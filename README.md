@@ -1,5 +1,7 @@
 # AES 128 Cryptographic IC
 
+![AES 128 Chip](./images/AES_128_Chip.png)
+
 ## Overview
 
 This chip was designed as the group final project of a Digital Integrated Circuits course at the University of Notre Dame. The prompt for the final was to create an integrated circuit that utilized a finite state machine to support some sort of real world application. Andres Perez, Colin Ryan, and I chose to create an encryption/decryption accelerator for microcontrollers considering the recent renewed emphasis on cybersecurity. 
